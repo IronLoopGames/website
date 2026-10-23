@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Instruments of Power</title>
-  <meta name="description" content="A tactical RPG where you craft your own spells and command multiple avatars of yourself in turn-based combat. Coming 2026 on Steam." />
+  <meta name="description" content="A turn-based tactical RPG where every spell you cast is one you built. Prime the ground, summon your selves, strike the shadows. Coming Q1 2027 on Steam." />
   <meta property="og:title" content="Instruments of Power" />
-  <meta property="og:description" content="Craft custom spells. Summon your avatars. Uncover the truth." />
+  <meta property="og:description" content="Build your spells. Prime the ground. Summon your selves. Strike the shadows." />
   <meta property="og:image" content="assets/hero.webp" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -31,7 +31,6 @@
       line-height: 1.7;
     }
 
-    /* ── HERO ── */
     .hero {
       position: relative;
       min-height: 100svh;
@@ -88,7 +87,6 @@
       color: var(--gold);
     }
 
-    /* ── BUTTONS ── */
     .cta-group {
       display: flex;
       flex-wrap: wrap;
@@ -138,7 +136,6 @@
       transform: translateY(-2px);
     }
 
-    /* ── MAIN CONTENT ── */
     .section {
       max-width: var(--max);
       margin: 0 auto;
@@ -149,7 +146,6 @@
       padding-top: 0;
     }
 
-    /* ── TRAILER ── */
     .trailer-wrap {
       position: relative;
       padding-bottom: 56.25%;
@@ -164,18 +160,60 @@
       height: 100%;
     }
 
-    /* ── DESCRIPTION ── */
     .description p {
       margin-bottom: 1.25rem;
       font-size: 1.05rem;
       color: var(--text);
     }
 
-    /* ── FEATURES ── */
+    .description p {
+      max-width: 68ch;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .description .lede {
+      font-size: 1.15rem;
+    }
+
+    .description .closing {
+      margin-top: 2.5rem;
+      font-style: italic;
+      color: var(--gold);
+      text-align: center;
+    }
+
+    .banner {
+      margin: 3.5rem 0 1.5rem;
+    }
+
+    .banner img,
+    .divider img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .clip {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1170 / 412;
+      margin: 1.5rem 0 2rem;
+      background: #000;
+    }
+
+    .divider {
+      margin: 2.5rem 0 0;
+    }
+
+    .features li strong {
+      color: var(--gold);
+      font-weight: normal;
+    }
+
     .features {
       margin-top: 2.5rem;
-      border-top: 1px solid rgba(201, 168, 76, 0.2);
-      padding-top: 2rem;
     }
 
     .features h2 {
@@ -209,7 +247,6 @@
       top: 0.45em;
     }
 
-    /* ── INFO STRIP ── */
     .info-strip {
       display: flex;
       flex-wrap: wrap;
@@ -229,7 +266,6 @@
       color: var(--text);
     }
 
-    /* ── SCREENSHOTS ── */
     .screenshots-section {
       padding: 0 0 4rem;
     }
@@ -251,7 +287,6 @@
       padding: 0 1.5rem 1rem;
       scrollbar-width: thin;
       scrollbar-color: rgba(201,168,76,0.3) transparent;
-      /* allow full-bleed scroll */
       max-width: 100%;
     }
 
@@ -270,7 +305,6 @@
       transform: translateY(-3px);
     }
 
-    /* ── LIGHTBOX ── */
     #lightbox {
       display: none;
       position: fixed;
@@ -291,7 +325,6 @@
       box-shadow: 0 0 80px rgba(0,0,0,0.8);
     }
 
-    /* ── FOOTER ── */
     footer {
       border-top: 1px solid rgba(255,255,255,0.06);
       padding: 2rem 1.5rem;
@@ -318,14 +351,13 @@
 </head>
 <body>
 
-  <!-- HERO -->
   <header class="hero">
     <div class="hero-bg"></div>
     <div class="hero-content">
       <img src="assets/logo.webp" alt="Instruments of Power" class="hero-logo" />
       <p class="hero-tagline">
-        Craft your spells. Summon your avatars.<br>
-        <em>Uncover the truth.</em>
+        Build your spells. Prime the ground.<br>
+        <em>Summon your selves.</em>
       </p>
       <div class="cta-group">
         <a href="https://store.steampowered.com/app/3791850/Instruments_of_Power/" target="_blank" rel="noopener" class="btn btn-primary">
@@ -348,12 +380,11 @@
     </div>
   </header>
 
-  <!-- TRAILER -->
   <section class="section">
     <div class="trailer-wrap">
       <iframe
         src="https://www.youtube.com/embed/uDcYSUA0BcI"
-        title="Instruments of Power – Official Trailer"
+        title="Instruments of Power: Demo Trailer"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
         allowfullscreen
@@ -362,60 +393,93 @@
     </div>
   </section>
 
-  <!-- DESCRIPTION + FEATURES -->
   <section class="section">
     <div class="description">
-      <p>
-        Instruments of Power is a tactical RPG set in a grimdark fantasy world devoured by a spreading shadow. You are a sorcerer who made a world-shaking discovery — and in doing so, lost your body and unleashed an ancient evil upon the land.
+      <p class="lede">
+        Instruments of Power is a turn-based tactical RPG where every spell you cast is one you built. Primordial spells spread fire, lay ice, choke passages with thorns, strike with lightning. Ritual spells consume those effects to summon your selves, drain foes, or change the shape of the fight. Every turn you prime, consume, strike.
       </p>
+
+      <video class="clip" muted loop playsinline preload="none" poster="assets/media/clip-bigspell.poster.avif" aria-hidden="true">
+        <source src="assets/media/clip-bigspell.mp4" type="video/mp4" />
+      </video>
+
+      <h3 class="banner"><img src="assets/media/banner-build.webp" alt="Build your spells" width="1560" height="250" /></h3>
+      <video class="clip" muted loop playsinline preload="none" poster="assets/media/clip-crafting.poster.avif" aria-hidden="true">
+        <source src="assets/media/clip-crafting.mp4" type="video/mp4" />
+      </video>
       <p>
-        Now bound to a mysterious sanctuary outside time, your disembodied soul survives only through magic. Freed from physical constraints, you can invoke multiple avatars of yourself — powerful, disposable extensions sent to reclaim what was lost. To fight back, you'll craft your own spells using discovered catalysts, effects, and modifiers, shaping your arsenal to match enemy tactics and manipulate the battlefield.
+        Every spell grows from a catalyst: a Primestone you conquered, with its own damage affinity, its own cost, its own skill tree. Extend your spell's ground footprint with effects and shape mods, each drawing from the catalyst's energy budget. Spend aether to upgrade your catalysts: more energy, new behaviors, sharper damage, wider range. Every spell you bring to battle is one you built.
       </p>
+
+      <h3 class="banner"><img src="assets/media/banner-prime.webp" alt="Prime the ground" width="1560" height="250" /></h3>
       <p>
-        At the heart of it all lies a question: <em>How far will you go to undo what you've done?</em>
+        Fire spreads and catches what's flammable. Ice raises walls and freezes water into platforms. Thorns choke corridors and burn when fire finds them. Lightning strikes where you point it. Your primordial spells deal damage now and leave trails your rituals can spend next turn. Prime, strike, or both on the same cast.
       </p>
+
+      <h3 class="banner"><img src="assets/media/banner-summon.webp" alt="Summon your selves" width="1560" height="250" /></h3>
+      <video class="clip" muted loop playsinline preload="none" poster="assets/media/clip-summon.poster.avif" aria-hidden="true">
+        <source src="assets/media/clip-summon.mp4" type="video/mp4" />
+      </video>
+      <p>
+        Ritual spells spend what's on the ground. The right terrain setup lets you summon your selves, each avatar carrying the spells you built. Throw them forward. Hold them back. Sacrifice one for a powerful burst. Every summon costs tether, the thread that holds your soul to the world.
+      </p>
+
+      <h3 class="banner"><img src="assets/media/banner-strike.webp" alt="Strike the shadows" width="1560" height="250" /></h3>
+      <video class="clip" muted loop playsinline preload="none" poster="assets/media/clip-strike.poster.avif" aria-hidden="true">
+        <source src="assets/media/clip-strike.mp4" type="video/mp4" />
+      </video>
+      <p>
+        The shadows don't stop. Waves rush through the terrain you primed. Some are Archons: bosses with powers no common foe has. Evasive teleport. Damage mirror. Magic that slides right off. The question is not how long you last. The question is whether what you built is enough.
+      </p>
+      <video class="clip" muted loop playsinline preload="none" poster="assets/media/clip-sealbreak.poster.avif" aria-hidden="true">
+        <source src="assets/media/clip-sealbreak.mp4" type="video/mp4" />
+      </video>
     </div>
 
     <div class="features">
-      <h2>Key Features</h2>
+      <h2 class="banner"><img src="assets/media/banner-features.webp" alt="Key features" width="1560" height="250" /></h2>
       <ul>
-        <li>Craft custom spells using discovered catalysts, effects, and mods</li>
-        <li>Invoke multiple avatars of yourself with full tactical capabilities</li>
-        <li>Two-layer gameplay: sanctuary management and turn-based tactical combat</li>
-        <li>Dark fantasy setting with a deceptive narrative</li>
+        <li><strong>Spell building:</strong> wire catalysts, effects, and shape mods in the spell editor. Every spell you cast is one you built.</li>
+        <li><strong>Primordial and ritual layers:</strong> primordial spells shape the ground with fire, ice, thorns, and more. Ritual spells consume what's there to summon, drain, and transform.</li>
+        <li><strong>Catalyst upgrade trees:</strong> spend aether on each catalyst's upgrade tree for more energy, sharper damage, wider range, and new behaviors.</li>
+        <li><strong>Avatar-team play:</strong> summon your selves through the ground you shaped. Each carries the spells you built. Throw them forward, hold them back, or sacrifice one for a powerful burst.</li>
+        <li><strong>Tether:</strong> your soul's thread thins with every round. Run out and you're pulled back to Sanctuary.</li>
+        <li><strong>Sanctuary hub:</strong> between battles, build, upgrade, test spells, and plan your next conquest.</li>
+        <li><strong>Varied foes:</strong> Hounds chase. Reapers strike hard and fold fast. Lancers hold the line. Each gains new tricks as the campaign opens. Archons arrive with powers no common foe has.</li>
+        <li><strong>Conquer Primestones:</strong> each one becomes a catalyst you'll wield. Every conquest adds a new way to build.</li>
       </ul>
     </div>
 
+    <div class="description">
+      <p class="closing">Every spell you cast, you built. Every avatar you summon, your soul flickers. Every ruin you reclaim, you fought for.</p>
+    </div>
+    <div class="divider"><img src="assets/media/divider-skull.webp" alt="" width="1560" height="263" loading="lazy" /></div>
+
     <div class="info-strip">
-      <span class="info-item"><strong>Genre</strong> Tactical RPG</span>
-      <span class="info-item"><strong>Platform</strong> PC/Steam · Steam Deck</span>
-      <span class="info-item"><strong>Release</strong> 2026</span>
+      <span class="info-item"><strong>Genre</strong> Turn-based tactical RPG</span>
+      <span class="info-item"><strong>Platform</strong> PC (Steam) · Steam Deck (planned)</span>
+      <span class="info-item"><strong>Release</strong> Q1 2027</span>
       <span class="info-item"><strong>Developer</strong> Iron Loop Games</span>
     </div>
   </section>
 
-  <!-- SCREENSHOTS -->
   <div class="screenshots-section">
     <p class="screenshots-label">Screenshots</p>
     <div class="screenshots-scroll" id="screenshotStrip">
-      <img src="assets/screenshot-1.webp" alt="Screenshot 1" loading="lazy" />
-      <img src="assets/screenshot-2.webp" alt="Screenshot 2" loading="lazy" />
-      <img src="assets/screenshot-3.webp" alt="Screenshot 3" loading="lazy" />
-      <img src="assets/screenshot-4.webp" alt="Screenshot 4" loading="lazy" />
-      <img src="assets/screenshot-5.webp" alt="Screenshot 5" loading="lazy" />
-      <img src="assets/screenshot-6.webp" alt="Screenshot 6" loading="lazy" />
-      <img src="assets/screenshot-7.webp" alt="Screenshot 7" loading="lazy" />
-      <img src="assets/screenshot-8.webp" alt="Screenshot 8" loading="lazy" />
-      <img src="assets/screenshot-9.webp" alt="Screenshot 9" loading="lazy" />
+      <img src="assets/screenshot-1.webp" alt="Avatars on a tactical grid among fire and ice spikes" loading="lazy" />
+      <img src="assets/screenshot-2.webp" alt="A team of avatars facing enemies across burning thorns in a ruin" loading="lazy" />
+      <img src="assets/screenshot-3.webp" alt="Build it, cast it: a spell graph in the editor next to the same spell landing in battle" loading="lazy" />
+      <img src="assets/screenshot-4.webp" alt="Lightning and fire explode through a line of enemies" loading="lazy" />
+      <img src="assets/screenshot-5.webp" alt="The world map, with Primestones to conquer" loading="lazy" />
+      <img src="assets/screenshot-6.webp" alt="Avatars hold a broken bridge against an advancing band of enemies" loading="lazy" />
+      <img src="assets/screenshot-7.webp" alt="A catalyst upgrade tree" loading="lazy" />
     </div>
   </div>
 
-  <!-- LIGHTBOX -->
   <div id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
     <img id="lightbox-img" src="" alt="" />
   </div>
 
-  <!-- FOOTER -->
   <footer>
     <nav class="footer-links">
       <a href="https://store.steampowered.com/app/3791850/Instruments_of_Power/" target="_blank" rel="noopener">Steam</a>
@@ -424,11 +488,22 @@
       <a href="https://x.com/iron_loop_games" target="_blank" rel="noopener">X / Twitter</a>
       <a href="mailto:play@ironloopgames.com">Contact</a>
     </nav>
+    <p>Iron Loop Games is a small independent studio in Rennes, France.</p>
     <p>© 2026 Iron Loop Games. All rights reserved.</p>
   </footer>
 
   <script>
-    // Lightbox
+    const clips = document.querySelectorAll('video.clip');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) e.target.play().catch(() => {});
+          else e.target.pause();
+        });
+      }, { threshold: 0.25 });
+      clips.forEach(v => io.observe(v));
+    }
+
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightbox-img');
 
